@@ -1,0 +1,29 @@
+# Agent
+langgraph>=0.2
+langgraph-checkpoint-sqlite>=2.0   # persistent conversation memory (optional; falls back to in-memory)
+langchain-core>=0.3
+langchain-groq>=0.2                # default provider (free tier)
+langchain-openai>=0.2
+# langchain-anthropic>=0.2         # uncomment for LLM_PROVIDER=anthropic
+# langchain-ollama>=0.2            # uncomment for LLM_PROVIDER=ollama (local models)
+
+# RAG
+chromadb>=0.5
+
+# API + UI
+fastapi>=0.110
+uvicorn[standard]>=0.29
+streamlit>=1.37                    # st.fragment (live refresh), st.status, st.write_stream
+pandas>=2.0
+requests>=2.31
+
+# Utils
+pydantic>=2.5
+python-dotenv>=1.0
+
+# Observability (optional; active only when LANGFUSE_* keys are set)
+langfuse>=2.0
+
+# Tests
+pytest>=8.0
+httpx>=0.27                        # FastAPI TestClient
